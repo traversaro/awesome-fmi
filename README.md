@@ -79,6 +79,7 @@ For the official list of tools that support FMI 2, check http://fmi-standard.org
 - [ROS fmi_adapter](https://github.com/boschresearch/fmi_adapter) - FMI support for [ROS](http://www.ros.org/), a flexible framework for writing robot software. [APACHE2]
 - [fmi_adapter_ros2](https://github.com/boschresearch/fmi_adapter_ros2) - FMI support for [ROS2](https://index.ros.org/doc/ros2/), the new version of the Robot Operating System. [APACHE2]
 - [fmu-viewer](https://hyumo.github.io/fmuviewer-web/) - A simple FMU viewer in the browser
+- [Equatum](https://equatum.eu/fmu-from-data) - Fits an equation to measured data or a lookup table and exports it as an FMI 2.0 FMU (Model Exchange and Co-Simulation). [Commercial]
 
 ## FMI 3
 
